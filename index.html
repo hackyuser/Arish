@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Social Media Marketer & Designer</title>
+  <meta name="description" content="Social media marketing, visual editing and design, and sales and marketing by Your Name.">
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --surface: #19191f;
+      --text: #f4f4f6;
+      --muted: #a0a0ab;
+      --accent: #ff5a5f;
+      --accent2: #ffb84d;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+    /* Header */
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(15,15,18,0.9);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid #25252c;
+    }
+    header .wrap { display: flex; justify-content: space-between; align-items: center; height: 62px; }
+    .logo { font-weight: 800; letter-spacing: 0.5px; }
+    .logo span { color: var(--accent); }
+    nav a { margin-left: 20px; color: var(--muted); font-size: 0.93rem; }
+    nav a:hover { color: var(--text); }
+
+    /* Hero */
+    .hero { padding: 100px 0 80px; }
+    .eyebrow { color: var(--accent2); font-weight: 600; font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase; }
+    .hero h1 { font-size: clamp(2.2rem, 7vw, 4rem); line-height: 1.1; margin: 14px 0 18px; }
+    .hero h1 em { font-style: normal; background: linear-gradient(90deg, var(--accent), var(--accent2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .hero p { color: var(--muted); max-width: 580px; font-size: 1.1rem; margin-bottom: 28px; }
+    .btn { display: inline-block; padding: 12px 24px; border-radius: 10px; font-weight: 600; margin-right: 10px; margin-bottom: 10px; }
+    .btn.primary { background: var(--accent); color: #fff; }
+    .btn.ghost { border: 1px solid #3a3a44; }
+    .btn:hover { opacity: 0.88; }
+
+    section { padding: 64px 0; }
+    h2 { font-size: 1.7rem; margin-bottom: 8px; }
+    .sub { color: var(--muted); margin-bottom: 28px; }
+
+    /* Stats */
+    .stats { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+    .stat { background: var(--surface); border-radius: 14px; padding: 22px; }
+    .stat b { display: block; font-size: 2rem; color: var(--accent2); }
+    .stat span { color: var(--muted); font-size: 0.92rem; }
+
+    /* Services */
+    .grid3 { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .card { background: var(--surface); border-radius: 14px; padding: 24px; }
+    .card .icon { font-size: 1.8rem; margin-bottom: 10px; }
+    .card h3 { margin-bottom: 6px; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+
+    /* Work gallery */
+    .work { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+    .piece { background: var(--surface); border-radius: 14px; overflow: hidden; }
+    /* Replace each .thumb with: <img src="images/your-file.jpg" alt="..."> */
+    .thumb {
+      aspect-ratio: 4 / 3;
+      display: flex; align-items: center; justify-content: center;
+      color: rgba(255,255,255,0.85); font-weight: 600;
+    }
+    .t1 { background: linear-gradient(135deg, #ff5a5f, #ff9a5f); }
+    .t2 { background: linear-gradient(135deg, #6a5cff, #b45cff); }
+    .t3 { background: linear-gradient(135deg, #1fb6a6, #3d7bff); }
+    .piece img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+    .piece .info { padding: 16px 18px 20px; }
+    .piece .cat { color: var(--accent2); font-size: 0.78rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; }
+    .piece h3 { margin: 4px 0; font-size: 1.05rem; }
+    .piece p { color: var(--muted); font-size: 0.92rem; }
+
+    /* Tools */
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chips span { background: var(--surface); padding: 7px 15px; border-radius: 99px; font-size: 0.92rem; }
+
+    /* Contact */
+    .contact-box { background: var(--surface); border-radius: 18px; padding: 40px 28px; text-align: center; }
+    .contact-box h2 { margin-bottom: 10px; }
+    .contact-box p { color: var(--muted); margin-bottom: 22px; }
+    .links { margin-top: 18px; color: var(--muted); }
+    .links a:hover { color: var(--accent); }
+
+    footer { padding: 30px 0; text-align: center; color: var(--muted); font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <a class="logo" href="#top">YOUR<span>NAME</span></a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <div class="wrap hero">
+      <div class="eyebrow">Social Media Marketer · Visual Editor · Designer</div>
+      <h1>I turn brands into <em>content people stop scrolling for.</em></h1>
+      <p>I plan, design and edit social media content that builds audiences and drives sales. Add one line about the type of brands or clients you work with.</p>
+      <a class="btn primary" href="#work">View my work</a>
+      <a class="btn ghost" href="#contact">Hire me</a>
+    </div>
+
+    <!-- RESULTS: replace with your real numbers -->
+    <section style="padding-top:0">
+      <div class="wrap">
+        <div class="stats">
+          <div class="stat"><b>+150%</b><span>Follower growth in 6 months</span></div>
+          <div class="stat"><b>2.5M</b><span>Total reel views generated</span></div>
+          <div class="stat"><b>30+</b><span>Brands and clients served</span></div>
+          <div class="stat"><b>₹0L</b><span>Sales driven through campaigns</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="wrap">
+        <h2>What I do</h2>
+        <p class="sub">From strategy to the final post.</p>
+        <div class="grid3">
+          <div class="card">
+            <div class="icon">📈</div>
+            <h3>Social Media Marketing</h3>
+            <p>Content calendars, growth strategy, community management, and paid campaigns on Instagram, Facebook, LinkedIn and YouTube.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🎬</div>
+            <h3>Visual & Video Editing</h3>
+            <p>Reels, short-form video, ad creatives, thumbnails and photo retouching that keep the audience watching.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🎨</div>
+            <h3>Graphic Design</h3>
+            <p>Logos, brand kits, posters, social media templates and marketing material with a consistent look.</p>
+          </div>
+          <div class="card">
+            <div class="icon">🤝</div>
+            <h3>Sales & Marketing</h3>
+            <p>Lead generation, outreach, product promotion and campaigns focused on turning attention into customers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work">
+      <div class="wrap">
+        <h2>Selected work</h2>
+        <p class="sub">A few projects I'm proud of. Replace the coloured boxes with your own images.</p>
+        <div class="work">
+
+          <div class="piece">
+            <div class="thumb t1">Add image here</div>
+            <div class="info">
+              <div class="cat">Social Media Campaign</div>
+              <h3>Brand / Client Name</h3>
+              <p>What you did and the result, e.g. "Grew Instagram from 2K to 12K in 4 months."</p>
+            </div>
+          </div>
+
+          <div class="piece">
+            <div class="thumb t2">Add image here</div>
+            <div class="info">
+              <div class="cat">Video Editing</div>
+              <h3>Reel / Ad Name</h3>
+              <p>Describe the project, your role, and the views, clicks or sales it brought in.</p>
+            </div>
+          </div>
+
+          <div class="piece">
+            <div class="thumb t3">Add image here</div>
+            <div class="info">
+              <div class="cat">Graphic Design</div>
+              <h3>Logo / Poster Name</h3>
+              <p>Describe the brief, your design approach, and the outcome.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="wrap">
+        <h2>About me</h2>
+        <p class="sub" style="max-width:640px">Write 3-4 sentences: who you are, how you got into marketing and design, what you enjoy making, and what kind of work you want next. Keep it personal and specific.</p>
+        <h3 style="margin:26px 0 12px;font-size:1.05rem">Tools I use</h3>
+        <div class="chips">
+          <span>Photoshop</span>
+          <span>Illustrator</span>
+          <span>Premiere Pro</span>
+          <span>After Effects</span>
+          <span>Canva</span>
+          <span>CapCut</span>
+          <span>Meta Business Suite</span>
+          <span>Google Analytics</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact-box">
+          <h2>Let's work together</h2>
+          <p>Need someone to grow your brand or create content that sells? Send me a message.</p>
+          <a class="btn primary" href="mailto:you@example.com">you@example.com</a>
+          <div class="links">
+            <a href="https://instagram.com/yourhandle">Instagram</a> ·
+            <a href="https://linkedin.com/in/yourname">LinkedIn</a> ·
+            <a href="https://behance.net/yourname">Behance</a> ·
+            <a href="https://wa.me/910000000000">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>© 2026 Your Name. All rights reserved.</footer>
+
+</body>
+</html>
